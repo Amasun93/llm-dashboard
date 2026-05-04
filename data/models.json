@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "title": "2026年AI大模型终极对比指南",
+    "subtitle": "普通人也能看懂的LLM选择指南",
+    "version": "v2.0",
+    "data_source": "SuperCLUE, LiveBench, SWE-bench, OSWorld, Artificial Analysis",
+    "generated_at": "{{ GENERATED_AT }}"
+  },
+  "models": [
+    {
+      "id": "opus-47",
+      "name": "Claude Opus 4.7",
+      "provider": "Anthropic",
+      "origin": "海外",
+      "logo_class": "claude",
+      "logo_url": "https://www.anthropic.com/favicon.ico",
+      "composite_score": 96,
+      "rank": 1,
+      "scores": {
+        "reasoning": 98,
+        "chinese": 82,
+        "coding": 98,
+        "multimodal": 92,
+        "agent": 95,
+        "language": 97
+      },
+      "price_input": 15.0,
+      "price_output": 75.0,
+      "context_window": "200K",
+      "free": false,
+      "tags": ["综合最强", "编程", "Agent"]
+    },
+    {
+      "id": "gpt54",
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "origin": "海外",
+      "logo_class": "gpt",
+      "logo_url": "https://openai.com/favicon.ico",
+      "composite_score": 92,
+      "rank": 2,
+      "scores": {
+        "reasoning": 95,
+        "chinese": 78,
+        "coding": 93,
+        "multimodal": 95,
+        "agent": 92,
+        "language": 94
+      },
+      "price_input": 10.0,
+      "price_output": 60.0,
+      "context_window": "128K",
+      "free": false,
+      "tags": ["多模态", "联网搜索"]
+    },
+    {
+      "id": "sonnet-46",
+      "name": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "origin": "海外",
+      "logo_class": "claude",
+      "logo_url": "https://www.anthropic.com/favicon.ico",
+      "composite_score": 88,
+      "rank": 3,
+      "scores": {
+        "reasoning": 89,
+        "chinese": 80,
+        "coding": 93,
+        "multimodal": 82,
+        "agent": 88,
+        "language": 91
+      },
+      "price_input": 3.0,
+      "price_output": 15.0,
+      "context_window": "200K",
+      "free": false,
+      "tags": ["性价比之王", "甜点模型"]
+    },
+    {
+      "id": "gemini-3pro",
+      "name": "Gemini 3 Pro",
+      "provider": "Google",
+      "origin": "海外",
+      "logo_class": "gemini",
+      "logo_url": "https://ai.google/favicon.ico",
+      "composite_score": 86,
+      "rank": 4,
+      "scores": {
+        "reasoning": 88,
+        "chinese": 75,
+        "coding": 85,
+        "multimodal": 96,
+        "agent": 85,
+        "language": 86
+      },
+      "price_input": 3.5,
+      "price_output": 10.5,
+      "context_window": "1M",
+      "free": false,
+      "tags": ["多模态最强", "长上下文"]
+    },
+    {
+      "id": "qwen3-max",
+      "name": "Qwen3 Max",
+      "provider": "阿里巴巴",
+      "origin": "国产",
+      "logo_class": "qwen",
+      "logo_url": "https://qwen.ai/favicon.ico",
+      "composite_score": 83,
+      "rank": 5,
+      "scores": {
+        "reasoning": 84,
+        "chinese": 93,
+        "coding": 86,
+        "multimodal": 78,
+        "agent": 80,
+        "language": 89
+      },
+      "price_input": 0.8,
+      "price_output": 2.4,
+      "context_window": "256K",
+      "free": false,
+      "tags": ["国产最强", "中文理解"]
+    },
+    {
+      "id": "kimi-k26",
+      "name": "Kimi K2.6",
+      "provider": "月之暗面",
+      "origin": "国产",
+      "logo_class": "kimi",
+      "logo_url": "https://kimi.moonshot.cn/favicon.ico",
+      "composite_score": 81,
+      "rank": 6,
+      "scores": {
+        "reasoning": 82,
+        "chinese": 91,
+        "coding": 80,
+        "multimodal": 72,
+        "agent": 80,
+        "language": 88
+      },
+      "price_input": 0.56,
+      "price_output": 2.25,
+      "context_window": "256K",
+      "free": false,
+      "tags": ["数学强", "长文本"]
+    },
+    {
+      "id": "glm-51",
+      "name": "GLM-5.1",
+      "provider": "智谱AI",
+      "origin": "国产",
+      "logo_class": "glm",
+      "logo_url": "https://open.bigmodel.cn/favicon.ico",
+      "composite_score": 79,
+      "rank": 7,
+      "scores": {
+        "reasoning": 78,
+        "chinese": 89,
+        "coding": 82,
+        "multimodal": 75,
+        "agent": 77,
+        "language": 85
+      },
+      "price_input": 0.38,
+      "price_output": 2.56,
+      "context_window": "128K",
+      "free": false,
+      "tags": ["性价比高", "中文好"]
+    },
+    {
+      "id": "qwen36-plus",
+      "name": "Qwen3.6-Plus",
+      "provider": "阿里巴巴",
+      "origin": "国产",
+      "logo_class": "qwen",
+      "logo_url": "https://qwen.ai/favicon.ico",
+      "composite_score": 77,
+      "rank": 8,
+      "scores": {
+        "reasoning": 76,
+        "chinese": 91,
+        "coding": 78,
+        "multimodal": 72,
+        "agent": 75,
+        "language": 86
+      },
+      "price_input": 0.35,
+      "price_output": 1.2,
+      "context_window": "256K",
+      "free": false,
+      "tags": ["中文理解", "性价比"]
+    },
+    {
+      "id": "doubao20",
+      "name": "豆包 Doubao 2.0",
+      "provider": "字节跳动",
+      "origin": "国产",
+      "logo_class": "doubao",
+      "logo_url": "https://www.doubao.com/favicon.ico",
+      "composite_score": 73,
+      "rank": 9,
+      "scores": {
+        "reasoning": 70,
+        "chinese": 88,
+        "coding": 68,
+        "multimodal": 75,
+        "agent": 72,
+        "language": 85
+      },
+      "price_input": 0.0,
+      "price_output": 0.0,
+      "context_window": "128K",
+      "free": true,
+      "tags": ["免费", "中文好"]
+    },
+    {
+      "id": "deepseek-v4pro",
+      "name": "DeepSeek V4 Pro",
+      "provider": "深度求索",
+      "origin": "国产",
+      "logo_class": "deepseek",
+      "logo_url": "https://platform.deepseek.com/favicon.ico",
+      "composite_score": 71,
+      "rank": 10,
+      "scores": {
+        "reasoning": 73,
+        "chinese": 82,
+        "coding": 78,
+        "multimodal": 60,
+        "agent": 68,
+        "language": 76
+      },
+      "price_input": 0.0,
+      "price_output": 0.41,
+      "context_window": "128K",
+      "free": true,
+      "tags": ["免费", "编程"]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "write-post",
+      "emoji": "📝",
+      "title": "写一篇产品推文",
+      "subtitle": "约5000字，含3个版本修改",
+      "cost_min": 0,
+      "cost_max": 3.6,
+      "cost_hint": "免费~旗舰",
+      "workflow": [
+        {"step": 1, "title": "明确任务目标", "desc": "告诉AI你要写什么主题、面向什么受众、什么风格（专业/轻松/故事化）"},
+        {"step": 2, "title": "头脑风暴选题", "desc": "让AI生成3-5个不同角度的选题方向和标题方案，你从中选择"},
+        {"step": 3, "title": "大纲设计", "desc": "确定选题后，让AI生成完整文章大纲（引言-主体-结尾），确认逻辑框架"},
+        {"step": 4, "title": "分节撰写", "desc": "逐节让AI撰写，每写完一节你审核并给出反馈，迭代2-3轮"},
+        {"step": 5, "title": "多版本生成", "desc": "基于定稿，让AI改写为专业版/活泼版/短版，适应不同发布渠道"},
+        {"step": 6, "title": "人工审校", "desc": "最终通读全文，修正事实错误，润色语气，添加配图建议"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Claude Opus 4.7", "price": "~$0.50", "cny": "≈¥3.6", "score": 98},
+        "value": {"label": "⚡ 聪明花钱", "model": "Sonnet 4.6 + Qwen3.6", "price": "~$0.15", "cny": "≈¥1.1", "score": 92},
+        "free": {"label": "💚 白嫖玩家", "model": "Qwen3.6-flash", "price": "$0", "cny": "¥0", "score": 85}
+      },
+      "note": "写推文<strong>免费模型完全够用</strong>。建议日常用免费，重要发布用Sonnet。Opus的优势在于文笔更自然、结构更精妙，但差距肉眼不太明显。"
+    },
+    {
+      "id": "dev-frontend",
+      "emoji": "💻",
+      "title": "开发前端页面",
+      "subtitle": "约500行代码，含调试",
+      "cost_min": 2.2,
+      "cost_max": 22,
+      "cost_hint": "免费~旗舰",
+      "workflow": [
+        {"step": 1, "title": "需求描述", "desc": "用自然语言详细描述页面功能、布局、交互效果，可提供参考截图或竞品链接"},
+        {"step": 2, "title": "技术栈确认", "desc": "AI根据需求推荐技术方案（简单页面用HTML/CSS/JS，复杂用React/Vue），确认后开始"},
+        {"step": 3, "title": "骨架代码", "desc": "AI先输出基础HTML结构和CSS布局，你确认整体框架"},
+        {"step": 4, "title": "功能填充", "desc": "逐个模块让AI添加JavaScript交互逻辑，每完成一个模块就测试"},
+        {"step": 5, "title": "预览调试", "desc": "复制代码到浏览器运行，截图报错信息让AI修复（通常2-4轮）"},
+        {"step": 6, "title": "响应式优化", "desc": "让AI适配手机端/平板端，调整断点和弹性布局"},
+        {"step": 7, "title": "细节打磨", "desc": "调整动画过渡、悬停效果、字体间距等视觉细节"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Claude Opus 4.7", "price": "~$3.00", "cny": "≈¥22", "score": 98},
+        "value": {"label": "⚡ 聪明花钱", "model": "Sonnet 4.6 + GLM-5.1", "price": "~$1.20", "cny": "≈¥8.6", "score": 93},
+        "free": {"label": "💚 白嫖玩家", "model": "DeepSeek + Qwen3.6", "price": "~$0.30", "cny": "≈¥2.2", "score": 82}
+      },
+      "note": "<strong>Sonnet 4.6是最佳平衡点</strong>。93分和98分差距很小，但费用差60%。Opus优势在于一次写出的代码更规范、Bug更少。"
+    },
+    {
+      "id": "analyze-data",
+      "emoji": "📊",
+      "title": "分析销售数据报告",
+      "subtitle": "50页PDF，含图表解读",
+      "cost_min": 0,
+      "cost_max": 18,
+      "cost_hint": "免费~旗舰",
+      "workflow": [
+        {"step": 1, "title": "文档上传", "desc": "将PDF报告上传给AI"},
+        {"step": 2, "title": "关键提取", "desc": "提取核心数据指标"},
+        {"step": 3, "title": "图表解读", "desc": "分析趋势图、饼图、柱状图"},
+        {"step": 4, "title": "异常检测", "desc": "找出数据异常点"},
+        {"step": 5, "title": "输出报告", "desc": "生成执行摘要和PPT大纲"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Gemini 3 Pro + Claude Opus", "price": "~$2.50", "cny": "≈¥18", "score": 97},
+        "value": {"label": "⚡ 聪明花钱", "model": "豆包 + Kimi K2.6", "price": "~$1.50", "cny": "≈¥11", "score": 88},
+        "free": {"label": "💚 白嫖玩家", "model": "豆包 Doubao 2.0", "price": "$0", "cny": "¥0", "score": 78}
+      },
+      "note": "图表理解能力是关键。Gemini看图最准，但豆包也不差。"
+    },
+    {
+      "id": "math-tutor",
+      "emoji": "🎓",
+      "title": "数学题辅导",
+      "subtitle": "20道竞赛级数学题",
+      "cost_min": 0,
+      "cost_max": 13,
+      "cost_hint": "免费~旗舰",
+      "workflow": [
+        {"step": 1, "title": "拍照上传", "desc": "用手机拍下题目"},
+        {"step": 2, "title": "题目理解", "desc": "AI识别题目类型和难度"},
+        {"step": 3, "title": "分步讲解", "desc": "要求AI一步一步推导"},
+        {"step": 4, "title": "举一反三", "desc": "让AI出3道类似题目"},
+        {"step": 5, "title": "错题总结", "desc": "AI分析错误原因"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Claude Opus 4.7", "price": "~$1.80", "cny": "≈¥13", "score": 95},
+        "value": {"label": "⚡ 聪明花钱", "model": "Kimi K2.6", "price": "~$0.60", "cny": "≈¥4.3", "score": 94},
+        "free": {"label": "💚 白嫖玩家", "model": "DeepSeek V3.2", "price": "$0", "cny": "¥0", "score": 90}
+      },
+      "note": "数学场景是<strong>国产模型的强项</strong>！<strong>强烈建议用免费方案</strong>。"
+    },
+    {
+      "id": "business-email",
+      "emoji": "📧",
+      "title": "写英文商务邮件",
+      "subtitle": "300字英文，需专业得体",
+      "cost_min": 0,
+      "cost_max": 0.4,
+      "cost_hint": "几乎免费",
+      "workflow": [
+        {"step": 1, "title": "背景说明", "desc": "告诉AI收件人身份和邮件目的"},
+        {"step": 2, "title": "语气设定", "desc": "指定语气风格"},
+        {"step": 3, "title": "初稿生成", "desc": "AI生成邮件正文"},
+        {"step": 4, "title": "润色优化", "desc": "检查语法和用词"},
+        {"step": 5, "title": "标题优化", "desc": "生成3个Subject Line"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Claude Opus 4.7", "price": "~$0.05", "cny": "≈¥0.4", "score": 98},
+        "value": {"label": "⚡ 聪明花钱", "model": "Sonnet 4.6", "price": "~$0.02", "cny": "≈¥0.14", "score": 95},
+        "free": {"label": "💚 白嫖玩家", "model": "DeepSeek V4 Pro", "price": "$0", "cny": "¥0", "score": 88}
+      },
+      "note": "商务邮件<strong>费用差异极小</strong>。重要邮件用Sonnet，日常免费即可。"
+    },
+    {
+      "id": "tech-translate",
+      "emoji": "🌍",
+      "title": "翻译技术文档",
+      "subtitle": "2万字中英互译",
+      "cost_min": 0,
+      "cost_max": 58,
+      "cost_hint": "免费~旗舰",
+      "workflow": [
+        {"step": 1, "title": "分段处理", "desc": "按章节拆分成小块"},
+        {"step": 2, "title": "术语表准备", "desc": "提取专业术语统一翻译"},
+        {"step": 3, "title": "逐段翻译", "desc": "按章节顺序翻译"},
+        {"step": 4, "title": "一致性检查", "desc": "检查术语和格式"},
+        {"step": 5, "title": "润色审校", "desc": "以资深译者身份优化"}
+      ],
+      "combos": {
+        "best": {"label": "👑 旗舰组合", "model": "Claude Opus 4.7", "price": "~$8.00", "cny": "≈¥58", "score": 97},
+        "value": {"label": "⚡ 聪明花钱", "model": "Qwen3.6-Plus", "price": "~$1.50", "cny": "≈¥11", "score": 93},
+        "free": {"label": "💚 白嫖玩家", "model": "Qwen3.6-flash", "price": "$0", "cny": "¥0", "score": 85}
+      },
+      "note": "<strong>中文理解是关键优势</strong>。Qwen3.6中文能力接近Claude，价格仅1/5。"
+    }
+  ]
+}
